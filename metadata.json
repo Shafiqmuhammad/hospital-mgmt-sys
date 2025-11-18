@@ -1,0 +1,5 @@
+{
+  "name": "Care Vision",
+  "description": "A comprehensive healthcare platform for managing doctors, patients, and medical records. It provides separate dashboards for administrators, management, and doctors to streamline clinical workflows.",
+  "requestFramePermissions": []
+}
